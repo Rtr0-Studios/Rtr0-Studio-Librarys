@@ -1,5 +1,4 @@
-# Rtr0 Studios Libraries
-List of libraries that are **open-sourced**, and, Created by us!
-Feel free to edit I will check here *periodically*!
-# Progress Map
-Revamp Player Control Script 
+# Rtr0 Studios Open Source Libraries
+Open source libraries for Luau (Roblox)
+Everything can be used without credit!
+Updates may be far and few.
